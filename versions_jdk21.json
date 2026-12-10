@@ -16,7 +16,7 @@
       "componentName": "Apache Tomcat",
       "dsrVersions": {
         "DSR 8.0.46": "11.0.29",
-        "DSR 8.0.47": "11.0.24"
+        "DSR 8.0.47": "11.0.29"
       },
       "latestComponentVersion": "11.0.30",
       "releaseDate": "December 8, 2026",
@@ -25,8 +25,8 @@
     {
       "componentName": "PostgreSQL",
       "dsrVersions": {
-        "DSR 8.0.46": "18.4",
-        "DSR 8.0.47": "18.4"
+        "DSR 8.0.46": "18.7",
+        "DSR 8.0.47": "18.7"
       },
       "latestComponentVersion": "PostgreSQL 19",
       "lastMajorVersion": "19",
